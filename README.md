@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA Veil. Rede, exposição e VPN no Windows. v0.1.0" width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA Veil. Rede, exposição e VPN no Windows. v0.2.0" width="100%">
 </picture>
 
 <sub>**Português** · [English ▾](#english)</sub>
@@ -62,11 +62,11 @@ Limite conhecido: se a VPN cair, o tráfego volta pela conexão comum e o Veil a
 
 ## Instalar
 
-1. Baixe `KitsuraVeil-Setup-v0.1.0.exe` na [última Release](https://github.com/yStaruck/kitsura-veil/releases/latest).
+1. Baixe `KitsuraVeil-Setup-v0.2.0.exe` na [última Release](https://github.com/yStaruck/kitsura-veil/releases/latest).
 2. O instalador ainda não tem assinatura digital, então o SmartScreen pode avisar. Confira o código abaixo com o arquivo `.sha256` da Release antes de continuar.
 
 ```powershell
-(Get-FileHash .\KitsuraVeil-Setup-v0.1.0.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraVeil-Setup-v0.2.0.exe -Algorithm SHA256).Hash
 ```
 
 Requisitos: Windows 10 ou 11 de 64 bits e Microsoft WebView2, que o instalador baixa se faltar.
@@ -87,7 +87,7 @@ O [Kitsura Guard](https://github.com/yStaruck/kitsura-guard) cuida de limpeza, p
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA Veil. Network, exposure and VPN on Windows. v0.1.0" width="100%">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA Veil. Network, exposure and VPN on Windows. v0.2.0" width="100%">
 </picture>
 
 <sub>[Português ▴](#portugues) · **English**</sub>
@@ -145,11 +145,11 @@ Known limit: if the VPN drops, traffic returns to your normal connection and Vei
 
 ## Install
 
-1. Download `KitsuraVeil-Setup-v0.1.0.exe` from the [latest release](https://github.com/yStaruck/kitsura-veil/releases/latest).
+1. Download `KitsuraVeil-Setup-v0.2.0.exe` from the [latest release](https://github.com/yStaruck/kitsura-veil/releases/latest).
 2. The installer is not digitally signed yet, so SmartScreen may warn you. Compare the code below with the `.sha256` file in the release before you continue.
 
 ```powershell
-(Get-FileHash .\KitsuraVeil-Setup-v0.1.0.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraVeil-Setup-v0.2.0.exe -Algorithm SHA256).Hash
 ```
 
 Requirements: 64-bit Windows 10 or 11 and Microsoft WebView2, which the installer downloads if missing.

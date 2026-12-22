@@ -1,5 +1,14 @@
 # Novidades
 
+## 0.2.0
+
+- **Abertura** no estilo do Guard, com as etapas reais do carregamento. Dá para encurtar ou desligar.
+- **Janela** igual à do Guard: barra própria, menus com Alt, tela cheia com F11 e posição lembrada.
+- **VPN:** aviso quando o servidor para de responder.
+- **DNS criptografado** agora cobre também o IPv6.
+- **Importar perfil** abre direto em Downloads.
+- **Correções** em desfazer rede pública, na origem dos logins recusados e em alguns perfis WireGuard.
+
 ## 0.1.0
 
 Primeira versão.
