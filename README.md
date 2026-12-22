@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA Veil. Rede, exposição e VPN no Windows. v0.3.0" width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA VEIL. Rede, exposição e VPN no Windows. v0.3.0" width="100%">
 </picture>
 
 <sub>**Português** · [English ▾](#english)</sub>
@@ -214,7 +214,7 @@ O [Kitsura Guard](https://github.com/yStaruck/kitsura-guard) cuida de limpeza, p
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA Veil. Network, exposure and VPN on Windows. v0.3.0" width="100%">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA VEIL. Network, exposure and VPN on Windows. v0.3.0" width="100%">
 </picture>
 
 <sub>[Português ▴](#portugues) · **English**</sub>
