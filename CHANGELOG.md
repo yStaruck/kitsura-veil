@@ -1,5 +1,13 @@
 # Novidades
 
+## 0.3.0
+
+- **Proteção contra queda da VPN:** se a VPN cair, a internet fica fechada até você reconectar ou liberar, e a rede da casa continua funcionando. Vem ligada nos perfis que cobrem todo o tráfego. Reiniciar o PC sempre libera.
+- **Globo 3D** feito de comandos, com as letras subindo na vertical. Em Vigília, Exposição e VPN dá para girar e aproximar.
+- **Invasores** diz em linguagem simples se alguém entrou ou tentou entrar, de onde veio e o que fazer.
+- **Linha do tempo** separada por dia, com cor e símbolo por assunto.
+- **Visual** com painéis de vidro e o mesmo acabamento do Kitsura Guard.
+
 ## 0.2.1
 
 - **Segurança da VPN:** se o bloqueio de IPv6 não puder ser aplicado, a VPN não liga. Na 0.2.0, uma demora do Windows podia deixar o IPv6 sair por fora. Atualize se você usa a VPN.

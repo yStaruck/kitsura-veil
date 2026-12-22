@@ -4,14 +4,14 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA Veil. Rede, exposição e VPN no Windows. v0.2.1" width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA Veil. Rede, exposição e VPN no Windows. v0.3.0" width="100%">
 </picture>
 
 <sub>**Português** · [English ▾](#english)</sub>
 
 **Veja quem está falando com o seu PC, o que está aberto e se o seu IP está exposto.**
 
-<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.2.1 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.3.0 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Baixar o Kitsura Veil](https://github.com/yStaruck/kitsura-veil/releases/latest)
 
@@ -21,7 +21,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/stats.svg">
-  <img src="docs/img/topo/stats.svg" alt="Instalador de 2,5 MB, motor com cerca de 8 MB de memória, 8 telas e nenhum envio sem clique" width="100%">
+  <img src="docs/img/topo/stats.svg" alt="Instalador de 2,8 MB, motor com cerca de 8 MB de memória, 8 telas e nenhum envio sem clique" width="100%">
 </picture>
 
 <picture>
@@ -46,7 +46,7 @@ Clique para abrir cada tela. O Veil mostra o que encontrou e explica o motivo; m
 
 **O que mostra:** um resumo em uma frase, o mapa de quais programas falam com quais destinos e quatro números: conexões ativas, portas abertas na rede, logins recusados e o seu IP público. Ao lado fica a linha do tempo.
 
-**Como usar:** clique num programa do mapa para ver só as conexões dele, em **Ver os motivos** para ver as que pedem atenção, ou num número para abrir a tela correspondente. `P` pausa a leitura.
+**Como usar:** clique num programa do mapa para ver só as conexões dele, em **Ver os motivos** para ver as que pedem atenção, ou num número para abrir a tela correspondente. Arraste o globo para girar e use a roda do mouse para aproximar. `P` pausa a leitura.
 </details>
 <details>
 <summary><b>2 · Conexões</b> — cada programa, IP e destino</summary>
@@ -73,7 +73,7 @@ Clique para abrir cada tela. O Veil mostra o que encontrou e explica o motivo; m
 
 **O que mostra:** logins pela rede ou pela Área de Trabalho Remota nos últimos 30 dias, recusados e aceitos, com origem, usuário e quantidade. Tudo vem do registro de Segurança do Windows: o que ele não registrou não aparece.
 
-**Como usar:** clique em **Ler como administrador** e aceite o aviso do Windows. O Veil só lê o registro, não altera nada. Um login recusado pode ser apenas uma senha errada de alguém da casa.
+**Como usar:** clique em **Ler como administrador** e aceite o aviso do Windows. O topo da tela responde se alguém entrou ou tentou entrar e o que fazer. O Veil só lê o registro, não altera nada. Um login recusado pode ser apenas uma senha errada de alguém da casa.
 </details>
 <details>
 <summary><b>5 · Exposição</b> — IP público e senhas vazadas</summary>
@@ -93,7 +93,7 @@ Clique para abrir cada tela. O Veil mostra o que encontrou e explica o motivo; m
 
 **Como usar:** clique em **Importar .conf**, escolha o arquivo do seu provedor e depois **Conectar** (o Windows pede administrador). A chave fica cifrada pelo Windows. Com a VPN ligada, fechar a janela deixa o Veil na bandeja; para sair de vez, use **Sair e desligar a VPN**.
 
-**Limites:** o Veil não fornece servidor. O DNS fica preso ao túnel quando o perfil cobre todo o tráfego. Se a VPN cair, a internet volta pela conexão comum e o Veil avisa; não há bloqueio automático da internet. Se não der para bloquear o IPv6, a VPN não liga.
+**Limites:** o Veil não fornece servidor. O DNS fica preso ao túnel quando o perfil cobre todo o tráfego. Nesses perfis, se a VPN cair, a internet fica fechada até você reconectar ou liberar; a rede da casa continua funcionando, e reiniciar o PC sempre libera. Se não der para bloquear o IPv6, a VPN não liga.
 </details>
 <details>
 <summary><b>7 · Rede</b> — DNS, Wi-Fi e ajustes com desfazer</summary>
@@ -147,15 +147,15 @@ A tecla `T` troca entre o tema escuro e o claro.
 | Pede administrador só para VPN, logins e ajustes | Trocar seu antivírus ou mexer no firewall do Windows |
 | Consulta serviços externos quando você clica | Fornecer servidor de VPN: o perfil é do seu provedor |
 
-Limites conhecidos: se a VPN cair, o tráfego volta pela conexão comum e o Veil avisa; ainda não há bloqueio automático da internet. Se não der para bloquear o IPv6, a VPN não liga.
+Limites conhecidos: a reconexão da VPN é um clique seu, e a proteção contra queda só vale para perfis que cobrem todo o tráfego. Se não der para bloquear o IPv6, a VPN não liga.
 
 ## Instalar
 
-1. Baixe `KitsuraVeil-Setup-v0.2.1.exe` na [última Release](https://github.com/yStaruck/kitsura-veil/releases/latest).
+1. Baixe `KitsuraVeil-Setup-v0.3.0.exe` na [última Release](https://github.com/yStaruck/kitsura-veil/releases/latest).
 2. O instalador ainda não tem assinatura digital, então o SmartScreen pode avisar. Confira o código abaixo com o arquivo `.sha256` da Release antes de continuar.
 
 ```powershell
-(Get-FileHash .\KitsuraVeil-Setup-v0.2.1.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraVeil-Setup-v0.3.0.exe -Algorithm SHA256).Hash
 ```
 
 Requisitos: Windows 10 ou 11 de 64 bits e Microsoft WebView2, que o instalador baixa se faltar.
@@ -214,14 +214,14 @@ O [Kitsura Guard](https://github.com/yStaruck/kitsura-guard) cuida de limpeza, p
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA Veil. Network, exposure and VPN on Windows. v0.2.1" width="100%">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA Veil. Network, exposure and VPN on Windows. v0.3.0" width="100%">
 </picture>
 
 <sub>[Português ▴](#portugues) · **English**</sub>
 
 **See who is talking to your PC, what is open, and whether your IP is exposed.**
 
-<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.2.1 beta"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.3.0 beta"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Download Kitsura Veil](https://github.com/yStaruck/kitsura-veil/releases/latest)
 
@@ -231,7 +231,7 @@ O [Kitsura Guard](https://github.com/yStaruck/kitsura-guard) cuida de limpeza, p
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/stats.svg">
-  <img src="docs/img/topo/en/stats.svg" alt="2.5 MB installer, engine using about 8 MB of memory, 8 screens and no requests without a click" width="100%">
+  <img src="docs/img/topo/en/stats.svg" alt="2.8 MB installer, engine using about 8 MB of memory, 8 screens and no requests without a click" width="100%">
 </picture>
 
 <picture>
@@ -258,7 +258,7 @@ Click a screen to expand it. Veil shows what it found and explains why; changing
 
 **What it shows:** a one-line summary, a map of which programs talk to which destinations and four numbers: active connections, ports open to the network, refused logins and your public IP. The timeline sits beside it.
 
-**How to use it:** click a program on the map to see only its connections, **Ver os motivos** to see the ones that need attention, or a number to open its screen. `P` pauses the reading.
+**How to use it:** click a program on the map to see only its connections, **Ver os motivos** to see the ones that need attention, or a number to open its screen. Drag the globe to turn it and scroll to zoom. `P` pauses the reading.
 </details>
 <details>
 <summary><b>2 · Connections (Conexões)</b> — every program, IP and destination</summary>
@@ -285,7 +285,7 @@ Click a screen to expand it. Veil shows what it found and explains why; changing
 
 **What it shows:** logins over the network or Remote Desktop in the last 30 days, refused and accepted, with origin, user and count. It all comes from the Windows Security log: what Windows did not record does not show up.
 
-**How to use it:** click **Ler como administrador** (read as administrator) and accept the Windows prompt. Veil only reads the log and changes nothing. A refused login may just be someone at home typing the wrong password.
+**How to use it:** click **Ler como administrador** (read as administrator) and accept the Windows prompt. The top of the screen says whether someone got in or tried to, and what to do. Veil only reads the log and changes nothing. A refused login may just be someone at home typing the wrong password.
 </details>
 <details>
 <summary><b>5 · Exposure (Exposição)</b> — public IP and leaked passwords</summary>
@@ -305,7 +305,7 @@ Click a screen to expand it. Veil shows what it found and explains why; changing
 
 **How to use it:** click **Importar .conf**, pick the file from your provider and then **Conectar** (Windows asks for administrator rights). Windows encrypts the key. With the VPN on, closing the window keeps Veil in the tray; to quit for good, use **Sair e desligar a VPN** (quit and disconnect).
 
-**Limits:** Veil does not provide a server. DNS stays inside the tunnel when the profile covers all traffic. If the VPN drops, the internet goes back to your normal connection and Veil warns you; there is no automatic internet block. If IPv6 cannot be blocked, the VPN does not turn on.
+**Limits:** Veil does not provide a server. DNS stays inside the tunnel when the profile covers all traffic. With those profiles, if the VPN drops, the internet stays closed until you reconnect or release it; your home network keeps working, and restarting the PC always releases it. If IPv6 cannot be blocked, the VPN does not turn on.
 </details>
 <details>
 <summary><b>7 · Network (Rede)</b> — DNS, Wi-Fi and settings you can undo</summary>
@@ -359,15 +359,15 @@ The `T` key switches between the dark and light themes.
 | Asks for administrator rights only for VPN, logins and settings | Replace your antivirus or change the Windows firewall |
 | Contacts external services when you click | Provide a VPN server: the profile comes from your provider |
 
-Known limits: if the VPN drops, traffic returns to your normal connection and Veil warns you; there is no automatic internet block yet. If IPv6 cannot be blocked, the VPN does not turn on.
+Known limits: reconnecting the VPN takes your click, and drop protection only applies to profiles that cover all traffic. If IPv6 cannot be blocked, the VPN does not turn on.
 
 ## Install
 
-1. Download `KitsuraVeil-Setup-v0.2.1.exe` from the [latest release](https://github.com/yStaruck/kitsura-veil/releases/latest).
+1. Download `KitsuraVeil-Setup-v0.3.0.exe` from the [latest release](https://github.com/yStaruck/kitsura-veil/releases/latest).
 2. The installer is not digitally signed yet, so SmartScreen may warn you. Compare the code below with the `.sha256` file in the release before you continue.
 
 ```powershell
-(Get-FileHash .\KitsuraVeil-Setup-v0.2.1.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraVeil-Setup-v0.3.0.exe -Algorithm SHA256).Hash
 ```
 
 Requirements: 64-bit Windows 10 or 11 and Microsoft WebView2, which the installer downloads if missing.
