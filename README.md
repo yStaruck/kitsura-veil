@@ -11,7 +11,7 @@
 
 **Veja quem está falando com o seu PC, o que está aberto e se o seu IP está exposto.**
 
-<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.2.1"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.2.1 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Baixar o Kitsura Veil](https://github.com/yStaruck/kitsura-veil/releases/latest)
 
@@ -221,7 +221,7 @@ O [Kitsura Guard](https://github.com/yStaruck/kitsura-guard) cuida de limpeza, p
 
 **See who is talking to your PC, what is open, and whether your IP is exposed.**
 
-<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.2.1"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.2.1 beta"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Download Kitsura Veil](https://github.com/yStaruck/kitsura-veil/releases/latest)
 
