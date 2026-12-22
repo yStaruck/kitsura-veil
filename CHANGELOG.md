@@ -1,5 +1,9 @@
 # Novidades
 
+## 0.2.1
+
+- **Segurança da VPN:** se o bloqueio de IPv6 não puder ser aplicado, a VPN não liga. Na 0.2.0, uma demora do Windows podia deixar o IPv6 sair por fora. Atualize se você usa a VPN.
+
 ## 0.2.0
 
 - **Abertura** no estilo do Guard, com as etapas reais do carregamento. Dá para encurtar ou desligar.
