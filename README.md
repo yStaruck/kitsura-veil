@@ -4,14 +4,14 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA VEIL. Rede, exposição e VPN no Windows. v0.3.0" width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA VEIL. Rede, exposição e VPN no Windows. v0.3.1" width="100%">
 </picture>
 
 <sub>**Português** · [English ▾](#english)</sub>
 
 **Veja quem está falando com o seu PC, o que está aberto e se o seu IP está exposto.**
 
-<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.3.0 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.3.1 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Baixar o Kitsura Veil](https://github.com/yStaruck/kitsura-veil/releases/latest)
 
@@ -21,7 +21,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/stats.svg">
-  <img src="docs/img/topo/stats.svg" alt="Instalador de 2,8 MB, motor com cerca de 8 MB de memória, 8 telas e nenhum envio sem clique" width="100%">
+  <img src="docs/img/topo/stats.svg" alt="Instalador de 5,8 MB, motor com cerca de 8 MB de memória, 8 telas e nenhum envio sem clique" width="100%">
 </picture>
 
 <picture>
@@ -89,11 +89,11 @@ Clique para abrir cada tela. O Veil mostra o que encontrou e explica o motivo; m
 
 <img src="docs/img/vpn.webp" alt="VPN com um perfil WireGuard importado" width="100%">
 
-**O que mostra:** o perfil, o servidor, se o túnel cobre todo o tráfego ou só as redes do perfil, e quanto foi enviado e recebido. O Veil avisa quando o servidor para de responder.
+**O que mostra:** o perfil, o servidor, se o túnel cobre todo o tráfego ou só as redes do perfil, e quanto foi enviado e recebido. O Veil avisa quando o servidor para de responder e, com a proteção ligada, refaz o túnel sozinho. **Testar vazamento** confere se programas, IPv6 ou DNS escapam por fora.
 
 **Como usar:** clique em **Importar .conf**, escolha o arquivo do seu provedor e depois **Conectar** (o Windows pede administrador). A chave fica cifrada pelo Windows. Com a VPN ligada, fechar a janela deixa o Veil na bandeja; para sair de vez, use **Sair e desligar a VPN**.
 
-**Limites:** o Veil não fornece servidor. O DNS fica preso ao túnel quando o perfil cobre todo o tráfego. Nesses perfis, se a VPN cair, a internet fica fechada até você reconectar ou liberar; a rede da casa continua funcionando, e reiniciar o PC sempre libera. Se não der para bloquear o IPv6, a VPN não liga.
+**Limites:** o Veil não fornece servidor. O DNS fica preso ao túnel quando o perfil cobre todo o tráfego. Nesses perfis, se a VPN cair, a internet fica fechada enquanto o Veil reconecta sozinho, ou até você liberar; a rede da casa continua funcionando, e reiniciar o PC sempre libera. Se não der para bloquear o IPv6, a VPN não liga.
 </details>
 <details>
 <summary><b>7 · Rede</b> — DNS, Wi-Fi e ajustes com desfazer</summary>
@@ -119,11 +119,11 @@ Clique para abrir cada tela. O Veil mostra o que encontrou e explica o motivo; m
 **Como usar:** aperte `R`. A linha do tempo ao lado das outras telas filtra por **suspeitas** ou **atenção**.
 </details>
 <details>
-<summary><b>⚙ Configurações</b> — tema e abertura</summary>
+<summary><b>⚙ Configurações</b> — avisos, VPN, histórico, aparência e atualização</summary>
 
-<img src="docs/img/configuracoes.webp" alt="Configurações com tema e tipo de abertura" width="100%">
+<img src="docs/img/configuracoes.webp" alt="Configurações em seis abas: Geral, Aparência, Avisos, VPN, Privacidade e Sobre" width="100%">
 
-**O que mostra:** **Tema** (Sistema, Escuro ou Claro) e **Abertura** (Completa, Curta ou Desligada).
+**O que mostra:** seis abas. **Geral** (iniciar com o Windows, o que acontece ao fechar, primeira tela, abertura), **Aparência** (tema, animações, globo), **Avisos** (avisos do Windows e programas de confiança), **VPN** (proteção contra queda, ligar ao abrir, teste de vazamento), **Privacidade** (prazo, exportar e apagar a linha do tempo) e **Sobre** (atualização).
 
 **Como usar:** aperte `,` ou o ⚙ da barra. Os menus aparecem com `Alt` (importar perfil, enviar feedback, novidades) e `F11` põe em tela cheia.
 </details>
@@ -147,16 +147,18 @@ A tecla `T` troca entre o tema escuro e o claro.
 | Pede administrador só para VPN, logins e ajustes | Trocar seu antivírus ou mexer no firewall do Windows |
 | Consulta serviços externos quando você clica | Fornecer servidor de VPN: o perfil é do seu provedor |
 
-Limites conhecidos: a reconexão da VPN é um clique seu, e a proteção contra queda só vale para perfis que cobrem todo o tráfego. Se não der para bloquear o IPv6, a VPN não liga.
+Limites conhecidos: a proteção contra queda e a reconexão automática só valem para perfis que cobrem todo o tráfego. Se não der para bloquear o IPv6, a VPN não liga.
 
 ## Instalar
 
-1. Baixe `KitsuraVeil-Setup-v0.3.0.exe` na [última Release](https://github.com/yStaruck/kitsura-veil/releases/latest).
+1. Baixe `KitsuraVeil-Setup-v0.3.1.exe` na [última Release](https://github.com/yStaruck/kitsura-veil/releases/latest).
 2. O instalador ainda não tem assinatura digital, então o SmartScreen pode avisar. Confira o código abaixo com o arquivo `.sha256` da Release antes de continuar.
 
 ```powershell
-(Get-FileHash .\KitsuraVeil-Setup-v0.3.0.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraVeil-Setup-v0.3.1.exe -Algorithm SHA256).Hash
 ```
+
+<img src="docs/img/instalador.webp" alt="Instalador do Kitsura Veil, com instalação rápida ou avançada" width="100%">
 
 Requisitos: Windows 10 ou 11 de 64 bits e Microsoft WebView2, que o instalador baixa se faltar.
 
@@ -214,14 +216,14 @@ O [Kitsura Guard](https://github.com/yStaruck/kitsura-guard) cuida de limpeza, p
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA VEIL. Network, exposure and VPN on Windows. v0.3.0" width="100%">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA VEIL. Network, exposure and VPN on Windows. v0.3.1" width="100%">
 </picture>
 
 <sub>[Português ▴](#portugues) · **English**</sub>
 
 **See who is talking to your PC, what is open, and whether your IP is exposed.**
 
-<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.3.0 beta"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.3.1 beta"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Download Kitsura Veil](https://github.com/yStaruck/kitsura-veil/releases/latest)
 
@@ -231,7 +233,7 @@ O [Kitsura Guard](https://github.com/yStaruck/kitsura-guard) cuida de limpeza, p
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/stats.svg">
-  <img src="docs/img/topo/en/stats.svg" alt="2.8 MB installer, engine using about 8 MB of memory, 8 screens and no requests without a click" width="100%">
+  <img src="docs/img/topo/en/stats.svg" alt="5.8 MB installer, engine using about 8 MB of memory, 8 screens and no requests without a click" width="100%">
 </picture>
 
 <picture>
@@ -301,11 +303,11 @@ Click a screen to expand it. Veil shows what it found and explains why; changing
 
 <img src="docs/img/vpn.webp" alt="VPN with an imported WireGuard profile" width="100%">
 
-**What it shows:** the profile, the server, whether the tunnel covers all traffic or only the profile's networks, and how much was sent and received. Veil warns you when the server stops answering.
+**What it shows:** the profile, the server, whether the tunnel covers all traffic or only the profile's networks, and how much was sent and received. Veil warns you when the server stops answering and, with protection on, rebuilds the tunnel by itself. **Testar vazamento** (leak test) checks whether apps, IPv6 or DNS escape outside the VPN.
 
 **How to use it:** click **Importar .conf**, pick the file from your provider and then **Conectar** (Windows asks for administrator rights). Windows encrypts the key. With the VPN on, closing the window keeps Veil in the tray; to quit for good, use **Sair e desligar a VPN** (quit and disconnect).
 
-**Limits:** Veil does not provide a server. DNS stays inside the tunnel when the profile covers all traffic. With those profiles, if the VPN drops, the internet stays closed until you reconnect or release it; your home network keeps working, and restarting the PC always releases it. If IPv6 cannot be blocked, the VPN does not turn on.
+**Limits:** Veil does not provide a server. DNS stays inside the tunnel when the profile covers all traffic. With those profiles, if the VPN drops, the internet stays closed while Veil reconnects on its own, or until you release it; your home network keeps working, and restarting the PC always releases it. If IPv6 cannot be blocked, the VPN does not turn on.
 </details>
 <details>
 <summary><b>7 · Network (Rede)</b> — DNS, Wi-Fi and settings you can undo</summary>
@@ -331,11 +333,11 @@ Click a screen to expand it. Veil shows what it found and explains why; changing
 **How to use it:** press `R`. The timeline beside the other screens filters by **suspeitas** (suspicious) or **atenção** (attention).
 </details>
 <details>
-<summary><b>⚙ Settings (Configurações)</b> — theme and opening</summary>
+<summary><b>⚙ Settings (Configurações)</b> — alerts, VPN, history, appearance and updates</summary>
 
-<img src="docs/img/configuracoes.webp" alt="Settings with theme and opening type" width="100%">
+<img src="docs/img/configuracoes.webp" alt="Settings in six tabs: General, Appearance, Alerts, VPN, Privacy and About" width="100%">
 
-**What it shows:** **Tema** (System, Dark or Light) and **Abertura** (Full, Short or Off).
+**What it shows:** six tabs. **Geral** (start with Windows, what closing does, first screen, opening), **Aparência** (theme, motion, globe), **Avisos** (Windows alerts and trusted programs), **VPN** (kill switch, connect on launch, leak test), **Privacidade** (retention, export and erase the timeline) and **Sobre** (updates).
 
 **How to use it:** press `,` or the ⚙ in the bar. `Alt` shows the menus (import profile, send feedback, changelog) and `F11` goes full screen.
 </details>
@@ -359,16 +361,18 @@ The `T` key switches between the dark and light themes.
 | Asks for administrator rights only for VPN, logins and settings | Replace your antivirus or change the Windows firewall |
 | Contacts external services when you click | Provide a VPN server: the profile comes from your provider |
 
-Known limits: reconnecting the VPN takes your click, and drop protection only applies to profiles that cover all traffic. If IPv6 cannot be blocked, the VPN does not turn on.
+Known limits: drop protection and automatic reconnection only apply to profiles that cover all traffic. If IPv6 cannot be blocked, the VPN does not turn on.
 
 ## Install
 
-1. Download `KitsuraVeil-Setup-v0.3.0.exe` from the [latest release](https://github.com/yStaruck/kitsura-veil/releases/latest).
+1. Download `KitsuraVeil-Setup-v0.3.1.exe` from the [latest release](https://github.com/yStaruck/kitsura-veil/releases/latest).
 2. The installer is not digitally signed yet, so SmartScreen may warn you. Compare the code below with the `.sha256` file in the release before you continue.
 
 ```powershell
-(Get-FileHash .\KitsuraVeil-Setup-v0.3.0.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraVeil-Setup-v0.3.1.exe -Algorithm SHA256).Hash
 ```
+
+<img src="docs/img/instalador.webp" alt="Kitsura Veil installer, with quick or advanced setup" width="100%">
 
 Requirements: 64-bit Windows 10 or 11 and Microsoft WebView2, which the installer downloads if missing.
 

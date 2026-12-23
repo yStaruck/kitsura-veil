@@ -1,5 +1,15 @@
 # Novidades
 
+## 0.3.1
+
+- **Configurações completas:** avisos do Windows, o que acontece ao fechar a janela, primeira tela, animações, programas de confiança, prazo e exportação do histórico.
+- **Teste de vazamento da VPN:** confere se programas, IPv6 ou DNS escapam por fora.
+- **VPN que se reconecta sozinha**, com a internet fechada até o servidor voltar.
+- **Atualizar pelo aplicativo** e **iniciar com o Windows**, os dois só se você quiser.
+- **Instalador novo**, com a arte da família Kitsura em azul.
+- **Abertura redesenhada** e botões da janela alinhados.
+- **O globo gira devagar o tempo todo**, mesmo com as animações do Windows desligadas. Dá para parar em Configurações, Aparência.
+
 ## 0.3.0
 
 - **Proteção contra queda da VPN:** se a VPN cair, a internet fica fechada até você reconectar ou liberar, e a rede da casa continua funcionando. Vem ligada nos perfis que cobrem todo o tráfego. Reiniciar o PC sempre libera.
