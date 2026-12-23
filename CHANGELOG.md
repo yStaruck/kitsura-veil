@@ -1,5 +1,12 @@
 # Novidades
 
+## 0.3.2
+
+- **Tela pequena e escala alta:** o instalador e o desinstalador apareciam cortados com o Windows em 125% ou mais. Agora usam a escala do monitor e nunca passam da tela.
+- **Janela do aplicativo** sempre dentro da tela, e o menu se reorganiza em janelas baixas ou estreitas.
+- **Atualização:** se ela falhar ou o pedido de administrador for recusado, o Veil volta a abrir na versão instalada.
+- **Desinstalador** com a tela da família também quando aberto pelas Configurações do Windows. Ela mostra a versão, a pasta e o que fica guardado.
+
 ## 0.3.1
 
 - **Configurações completas:** avisos do Windows, o que acontece ao fechar a janela, primeira tela, animações, programas de confiança, prazo e exportação do histórico.

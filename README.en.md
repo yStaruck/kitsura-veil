@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA VEIL. Network, exposure and VPN on Windows. v0.3.1" width="100%">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA VEIL. Network, exposure and VPN on Windows. v0.3.2" width="100%">
 </picture>
 
 <sub>[Português](README.md) · **English**</sub>
 
 **See who is talking to your PC, what is open, and whether your IP is exposed.**
 
-<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.3.1 beta"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.3.2 beta"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Download Kitsura Veil](https://github.com/yStaruck/kitsura-veil/releases/latest)
 
@@ -151,11 +151,11 @@ Known limits: drop protection and automatic reconnection only apply to profiles 
 
 ## Install
 
-1. Download `KitsuraVeil-Setup-v0.3.1.exe` from the [latest release](https://github.com/yStaruck/kitsura-veil/releases/latest).
+1. Download `KitsuraVeil-Setup-v0.3.2.exe` from the [latest release](https://github.com/yStaruck/kitsura-veil/releases/latest).
 2. The installer is not digitally signed yet, so SmartScreen may warn you. Compare the code below with the `.sha256` file in the release before you continue.
 
 ```powershell
-(Get-FileHash .\KitsuraVeil-Setup-v0.3.1.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraVeil-Setup-v0.3.2.exe -Algorithm SHA256).Hash
 ```
 
 <img src="docs/img/instalador.webp" alt="Kitsura Veil installer, with quick or advanced setup" width="100%">
