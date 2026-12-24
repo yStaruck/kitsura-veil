@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA VEIL. Rede, exposição e VPN no Windows. v0.3.2" width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA VEIL. Rede, exposição e VPN no Windows. v0.3.3" width="100%">
 </picture>
 
 <sub>**Português** · [English](README.en.md)</sub>
 
 **Veja quem está falando com o seu PC, o que está aberto e se o seu IP está exposto.**
 
-<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.3.2 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-veil/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.3.3 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Baixar o Kitsura Veil](https://github.com/yStaruck/kitsura-veil/releases/latest)
 
@@ -149,11 +149,11 @@ Limites conhecidos: a proteção contra queda e a reconexão automática só val
 
 ## Instalar
 
-1. Baixe `KitsuraVeil-Setup-v0.3.2.exe` na [última Release](https://github.com/yStaruck/kitsura-veil/releases/latest).
+1. Baixe `KitsuraVeil-Setup-v0.3.3.exe` na [última Release](https://github.com/yStaruck/kitsura-veil/releases/latest).
 2. O instalador ainda não tem assinatura digital, então o SmartScreen pode avisar. Confira o código abaixo com o arquivo `.sha256` da Release antes de continuar.
 
 ```powershell
-(Get-FileHash .\KitsuraVeil-Setup-v0.3.2.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraVeil-Setup-v0.3.3.exe -Algorithm SHA256).Hash
 ```
 
 <img src="docs/img/instalador.webp" alt="Instalador do Kitsura Veil, com instalação rápida ou avançada" width="100%">

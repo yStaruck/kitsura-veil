@@ -1,5 +1,10 @@
 # Novidades
 
+## 0.3.3
+
+- **Atualização mais segura, recomendada para todos:** o instalador é copiado para uma pasta que só administradores alteram, conferido ali e só então executado. Vale também para instalar o Kitsura Guard pelo Veil.
+- **Permissão recusada:** o Veil continua aberto e avisa, em vez de fechar e abrir de novo.
+
 ## 0.3.2
 
 - **Tela pequena e escala alta:** o instalador e o desinstalador apareciam cortados com o Windows em 125% ou mais. Agora usam a escala do monitor e nunca passam da tela.
